@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap");
+
+#output {
+  width: 80rem;
+  height: 12rem;
+  text-align: center;
+}
+
+h1 {
+  font-family: "Comic Relief";
+  height: 2rem;
+}
+
+p {
+  text-align: center;
+}
+
+body {
+  text-align: center;
+}
